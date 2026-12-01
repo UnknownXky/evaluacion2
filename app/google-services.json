@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "709985555966",
+    "firebase_url": "https://appmovilc1-c21c7-default-rtdb.firebaseio.com",
+    "project_id": "appmovilc1-c21c7",
+    "storage_bucket": "appmovilc1-c21c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709985555966:android:0402e1a3b9c6062b4f9caf",
+        "android_client_info": {
+          "package_name": "com.example.eva2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQpHiWuJZ9o19HI0Rwb3pGn4RiuTbYVj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
